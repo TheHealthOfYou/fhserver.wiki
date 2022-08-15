@@ -1,6 +1,6 @@
 # 1.0 Basic
 In this one we will learn the fhserver's basic.
-_fhserver_
+# _fhserver_
 ## 1.1 Enable fhserver
 Please move these files to you Python path/Lib/fhserver!<br/>
 If the "Lib" directory does not contain folder "fhserver",please create and move all the files into it yourself!<br/>
