@@ -4,3 +4,4 @@ Please move these files to you Python path/Lib/fhserver!<br/>
 If the "Lib" directory does not contain folder "fhserver",please create and move all the files into it yourself!<br/>
 My path:C:\Users\Administrator\AppData\Local\Programs\Python\Python310\Lib\fhserver<br/>
 Now,you can use!
+## 1.2 Create a server with the fhserver
